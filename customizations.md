@@ -13,6 +13,12 @@ Tools > Custom Assembly Reference
 
 Tools > Customization COde Wizard Dialog
 
+Tools > Custom String Manager
+
+- Test code frequently.
+
+
+
 
 
 
